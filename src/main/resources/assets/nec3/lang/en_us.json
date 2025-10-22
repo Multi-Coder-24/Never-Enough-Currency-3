@@ -27,7 +27,7 @@
   "text.nec3.balance": "§6[Bank Teller] §3Your account balance is %s MineDollar.",
   "text.nec3.pay_out": "§6[Bank Teller] §3You have paid %s MineDollar to %s.",
   "text.nec3.pay_in": "§6[Bank Teller] §3You have been paid %s MineDollar by %s.",
-  "text.nec3.pay_in_fail": "§6[Bank Teller] %s §4has tried to pay you %s §4but had insufficient funds.",
+  "text.nec3.pay_in_fail": "§6[Bank Teller] %s §4has tried to pay you %s MineDollar §4but had insufficient funds.",
   "text.nec3.pay_out_fail": "§6[Bank Teller] §4You have tried to pay %s §4for the amount of %s MineDollar §4but had insufficient funds.",
   "text.nec3.purchase_successful": "§6[Bank Teller] §3You have successfully purchased %s §3for the amount of %s MineDollar",
   "text.nec3.purchase_failed": "§6[Bank Teller] §4You tried purchased %s §4for the amount of %s MineDollar §4but had insufficient funds",
