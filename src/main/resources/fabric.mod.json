@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "nec3",
+  "version": "${version}",
+
+  "name": "Never Enough Currency 3",
+  "description": "A mod containing currency similar to USD. includes a banking system with a pay command.",
+  "authors": ["Multicoder","GamingProVideos"],
+  "contact": {},
+
+  "license": "LGPL-3.0",
+  "icon": "assets/nec3/icon.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "client": ["org.multicoder.nec3.client.NEC3Client"],
+    "main": ["org.multicoder.nec3.NEC3"]
+  },
+
+  "mixins": [
+    "nec3.mixins.json"
+  ],
+
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
