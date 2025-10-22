@@ -1,5 +1,5 @@
 {
-  "Comment": "Items",
+  "Comment_0": "Items",
   "item.nec3.coin_1": "Penny",
   "item.nec3.coin_5": "Nickel",
   "item.nec3.coin_10": "Dime",
@@ -13,24 +13,24 @@
   "item.nec3.note_500": "Five Hundred MineDollar",
 
 
-  "Comment": "Tabs",
+  "Comment_1": "Tabs",
   "itemGroup.nec3.money": "NEC3: Money",
 
-  "Comment": "Text",
-  "text.nec3.dev.add_money": "§6[Bank Teller] §3Added %s MineDollar to your account (Dev Mode).",
-  "text.nec3.dev.sub_money_success": "§6[Bank Teller] §3Withdrew %s from your account (Dev Mode).",
-  "text.nec3.dev.sub_money_failed": "§6[Bank Teller] §3Unable To Withdraw %s from your account (Dev Mode).",
+  "Comment_2": "Text",
+  "text.nec3.dev.add_money": "§6[Bank Teller] §3Added %s MineDollar §3to your account (Dev Mode).",
+  "text.nec3.dev.sub_money_success": "§6[Bank Teller] §3Withdrew %s §3from your account (Dev Mode).",
+  "text.nec3.dev.sub_money_failed": "§6[Bank Teller] §3Unable To Withdraw %s §3from your account (Dev Mode).",
   "text.nec3.dev.reset": "§6[Bank Teller] §3Your account's balance has been reset.",
-  "text.nec3.deposit": "§6[Bank Teller] §3Deposited %s MineDollar to your account.",
-  "text.nec3.withdraw": "§6[Bank Teller] §3Withdrew %s MineDollar from your account.",
-  "text.nec3.withdraw_fail": "§6[Bank Teller] §4Unable to Withdraw %s MineDollar from your account.",
+  "text.nec3.deposit": "§6[Bank Teller] §3Deposited %s MineDollar §3to your account.",
+  "text.nec3.withdraw": "§6[Bank Teller] §3Withdrew %s MineDollar §3from your account.",
+  "text.nec3.withdraw_fail": "§6[Bank Teller] §4Unable to Withdraw %s MineDollar §4from your account.",
   "text.nec3.balance": "§6[Bank Teller] §3Your account balance is %s MineDollar.",
   "text.nec3.pay_out": "§6[Bank Teller] §3You have paid %s MineDollar to %s.",
   "text.nec3.pay_in": "§6[Bank Teller] §3You have been paid %s MineDollar by %s.",
-  "text.nec3.pay_in_fail": "§6[Bank Teller] §3%s has tried to pay you %s but had insufficient funds.",
-  "text.nec3.pay_out_fail": "§6[Bank Teller] §4You have tried to pay %s for the amount of %s MineDollar but had insufficient funds.",
-  "text.nec3.purchase_successful": "§6[Bank Teller] §3You have successfully purchased %s for the amount of %s MineDollar",
-  "text.nec3.purchase_failed": "§6[Bank Teller] §4You tried purchased %s for the amount of %s MineDollar but had insufficient funds",
+  "text.nec3.pay_in_fail": "§6[Bank Teller] %s §4has tried to pay you %s §4but had insufficient funds.",
+  "text.nec3.pay_out_fail": "§6[Bank Teller] §4You have tried to pay %s §4for the amount of %s MineDollar §4but had insufficient funds.",
+  "text.nec3.purchase_successful": "§6[Bank Teller] §3You have successfully purchased %s §3for the amount of %s MineDollar",
+  "text.nec3.purchase_failed": "§6[Bank Teller] §4You tried purchased %s §4for the amount of %s MineDollar §4but had insufficient funds",
 
   "screen.nec3.shop": "Shop Screen",
   "argument.denomination_invalid": "Invalid Denomination: %s"

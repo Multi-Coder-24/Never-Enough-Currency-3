@@ -13,6 +13,7 @@ import org.multicoder.nec3.util.Denomination;
 
 import java.util.Objects;
 
+@SuppressWarnings("all")
 public class BankCommands {
     public static int Balance(CommandContext<ServerCommandSource> context) {
         NEC3Account account = Objects.requireNonNull(context.getSource().getPlayer()).getAttachedOrCreate(NEC3AttachmentTypes.ACCOUNT_TYPE);
@@ -30,7 +31,7 @@ public class BankCommands {
             account = account.Deposit(toAdd);
             context.getSource().getPlayer().setAttached(NEC3AttachmentTypes.ACCOUNT_TYPE, account);
             context.getSource().getPlayer().setStackInHand(Hand.MAIN_HAND,ItemStack.EMPTY);
-            context.getSource().getPlayer().sendMessage(Text.translatable("text.nec3.deposit",toAdd),false);
+            context.getSource().getPlayer().sendMessage(Text.translatable("text.nec3.deposit",CurrencyFormattings.ApplyFormatting(toAdd)),false);
             return 0;
         }
         return 1;
@@ -45,10 +46,10 @@ public class BankCommands {
             context.getSource().getPlayer().setAttached(NEC3AttachmentTypes.ACCOUNT_TYPE, (NEC3Account)RetData[0]);
             ItemStack money = value.getWithdraw(amount);
             context.getSource().getPlayer().getInventory().offerOrDrop(money);
-            context.getSource().getPlayer().sendMessage(Text.translatable("text.nec3.withdraw",value.getTotal(amount)),false);
+            context.getSource().getPlayer().sendMessage(Text.translatable("text.nec3.withdraw",CurrencyFormattings.ApplyFormatting(value.getTotal(amount))),false);
             return 0;
         }
-        context.getSource().getPlayer().sendMessage(Text.translatable("text.nec3.withdraw_fail",value.getTotal(amount)),false);
+        context.getSource().getPlayer().sendMessage(Text.translatable("text.nec3.withdraw_fail",CurrencyFormattings.ApplyFormatting(value.getTotal(amount))),false);
         return 1;
     }
 }
