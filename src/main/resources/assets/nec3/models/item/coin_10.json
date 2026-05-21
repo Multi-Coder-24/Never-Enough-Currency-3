@@ -1,0 +1,41 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "nec3:item/coin_10"
+	},
+    "gui_light": "front",
+    "display": {
+    "thirdperson_righthand": {
+      "translation": [0, 1.75, 0],
+      "scale": [0.25, 0.25, 0.25]
+    },
+    "thirdperson_lefthand": {
+      "translation": [0, 1.75, 0],
+      "scale": [0.25, 0.25, 0.25]
+    },
+    "firstperson_righthand": {
+      "translation": [0, 2, 0],
+      "scale": [0.25, 0.25, 0.25]
+    },
+    "firstperson_lefthand": {
+      "translation": [0, 2, 0],
+      "scale": [0.25, 0.25, 0.25]
+    },
+    "ground": {
+      "translation": [0, 0.5, 0],
+      "scale": [0.25, 0.25, 0.25]
+    },
+    "gui": {
+      "translation": [0, -5.5, 0],
+      "scale": [0.25, 0.25, 0.25]
+    },
+    "head": {
+      "translation": [0, 8.5, 0],
+      "scale": [0.25, 0.25, 0.25]
+    },
+    "fixed": {
+      "translation": [0, -7, 0],
+      "scale": [0.25, 0.25, 0.25]
+    }
+  }
+}
