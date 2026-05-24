@@ -1,6 +1,5 @@
 package org.multicoder.nec3.init;
 
-import net.minecraft.world.item.Item;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import org.multicoder.nec3.NEC3;

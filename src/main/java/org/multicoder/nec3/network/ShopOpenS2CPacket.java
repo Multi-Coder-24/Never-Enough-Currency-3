@@ -1,16 +1,11 @@
 package org.multicoder.nec3.network;
 
-import net.minecraft.client.Minecraft;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.resources.Identifier;
-import net.neoforged.api.distmarker.Dist;
-import net.neoforged.api.distmarker.OnlyIn;
-import net.neoforged.neoforge.network.handling.IPayloadContext;
 import org.jetbrains.annotations.NotNull;
 import org.multicoder.nec3.NEC3;
-import org.multicoder.nec3.screen.ShopScreen;
 import org.multicoder.nec3.shop.NEC3ServerShop;
 
 public record ShopOpenS2CPacket(NEC3ServerShop shop) implements CustomPacketPayload {

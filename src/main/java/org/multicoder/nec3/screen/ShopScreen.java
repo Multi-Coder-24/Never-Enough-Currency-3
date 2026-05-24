@@ -5,8 +5,6 @@ import net.minecraft.client.gui.components.Tooltip;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
 import net.neoforged.neoforge.client.network.ClientPacketDistributor;
-import net.neoforged.neoforge.client.network.registration.ClientNetworkRegistry;
-import net.neoforged.neoforge.network.PacketDistributor;
 import org.multicoder.nec3.network.ShopPurchaseC2SPacket;
 import org.multicoder.nec3.shop.NEC3ServerShop;
 import org.multicoder.nec3.util.Formatting;

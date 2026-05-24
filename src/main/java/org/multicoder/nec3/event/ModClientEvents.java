@@ -5,8 +5,6 @@ import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.network.event.RegisterClientPayloadHandlersEvent;
-import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
-import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 import org.multicoder.nec3.NEC3;
 import org.multicoder.nec3.network.ShopOpenS2CPacket;
 import org.multicoder.nec3.screen.ShopScreen;
@@ -15,7 +13,7 @@ import org.multicoder.nec3.screen.ShopScreen;
 public class ModClientEvents {
     @SubscribeEvent
     private static void RegisterPayloads(RegisterClientPayloadHandlersEvent event){
-        event.register(ShopOpenS2CPacket.TYPE,((payload, context) -> {
+        event.register(ShopOpenS2CPacket.TYPE,((payload, ignored) -> {
             Minecraft.getInstance().setScreen(new ShopScreen(payload.shop()));
         }));
     }
