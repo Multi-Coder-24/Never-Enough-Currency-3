@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "entries": [
+    "nec3:entity/zombie_drop",
+    "nec3:entity/drowned_drop",
+    "nec3:entity/evoker_drop",
+    "nec3:entity/ghast_drop",
+    "nec3:entity/hoglin_drop",
+    "nec3:entity/magma_cube_drop",
+    "nec3:entity/piglin_drop",
+    "nec3:entity/piglin_brute_drop",
+    "nec3:entity/pillager_drop",
+    "nec3:entity/cave_spider_drop",
+    "nec3:entity/phantom_drop",
+    "nec3:entity/shulker_drop",
+    "nec3:entity/ravager_drop",
+    "nec3:entity/vex_drop",
+    "nec3:entity/vindicator_drop",
+    "nec3:entity/wither_skeleton_drop",
+    "nec3:entity/wither_drop",
+    "nec3:entity/warden_drop",
+    "nec3:entity/witch_drop",
+    "nec3:entity/creeper_drop",
+    "nec3:entity/skeleton_drop",
+    "nec3:entity/enderman_drop",
+    "nec3:entity/spider_drop",
+    "nec3:entity/ender_dragon_drop",
+    "nec3:block/pillager_chest",
+    "nec3:block/woodland_mansion_chest"
+  ]
+}
