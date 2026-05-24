@@ -8,7 +8,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 
 import java.util.Random;
-
+@SuppressWarnings("all")
 public class ShopItem {
     public ItemStack Product;
     public float Price;

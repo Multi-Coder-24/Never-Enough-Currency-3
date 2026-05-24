@@ -1,7 +1,5 @@
 package org.multicoder.nec3.event;
 
-import net.neoforged.api.distmarker.Dist;
-import net.neoforged.api.distmarker.OnlyIn;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
@@ -10,7 +8,6 @@ import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 import org.multicoder.nec3.NEC3;
 import org.multicoder.nec3.init.NEC3Items;
 import org.multicoder.nec3.init.NEC3Tabs;
-import org.multicoder.nec3.network.ShopOpenS2CPacket;
 import org.multicoder.nec3.network.ShopPurchaseC2SPacket;
 
 @EventBusSubscriber(modid = NEC3.MODID,bus = EventBusSubscriber.Bus.MOD)
